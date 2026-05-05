@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUMP JUMP!</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 시작 화면 -->
+    <div id="blocker">
+        <div id="start-screen">
+            <h1>JUMP JUMP!</h1>
+            <p class="subtitle">3D Platformer Challenge</p>
+            <div class="controls-info">
+                <h3>Controls</h3>
+                <div class="control-row">
+                    <span>Move</span>
+                    <span class="key">W A S D</span>
+                </div>
+                <div class="control-row">
+                    <span>Look</span>
+                    <span class="key">Mouse</span>
+                </div>
+                <div class="control-row">
+                    <span>Jump</span>
+                    <span class="key">Space</span>
+                </div>
+            </div>
+            <button class="start-btn" id="start-btn">Click to Start</button>
+        </div>
+    </div>
+
+    <!-- HUD -->
+    <div id="hud">
+        <div id="crosshair"></div>
+        <div id="checkpoint-display">CP 1 / 6</div>
+        <div id="timer">00:00.00</div>
+        <div id="death-message">Fell!</div>
+        <div id="section-name"></div>
+
+        <!-- 튜토리얼 힌트 -->
+        <div id="tutorial-container">
+            <div class="tutorial-hint" id="hint-move">
+                <div class="hint-keys">
+                    <span class="hint-key">W</span>
+                    <div class="hint-key-row">
+                        <span class="hint-key">A</span>
+                        <span class="hint-key">S</span>
+                        <span class="hint-key">D</span>
+                    </div>
+                </div>
+                <p>WASD로 이동해보세요</p>
+            </div>
+            <div class="tutorial-hint" id="hint-look">
+                <div class="hint-icon">&#128065;</div>
+                <p>마우스로 주위를 둘러보세요</p>
+            </div>
+            <div class="tutorial-hint" id="hint-jump">
+                <div class="hint-keys">
+                    <span class="hint-key wide">SPACE</span>
+                </div>
+                <p>Space로 점프!</p>
+            </div>
+            <div class="tutorial-hint" id="hint-platform">
+                <div class="hint-icon">&#10145;</div>
+                <p>다음 플랫폼으로 점프하세요</p>
+            </div>
+            <div class="tutorial-hint" id="hint-checkpoint">
+                <div class="hint-icon">&#128204;</div>
+                <p>빛나는 링이 체크포인트입니다<br><small>떨어져도 여기서 다시 시작해요</small></p>
+            </div>
+            <div class="tutorial-hint" id="hint-ice">
+                <div class="hint-icon">&#10052;</div>
+                <p>미끄러운 표면 주의!<br><small>관성이 커집니다</small></p>
+            </div>
+            <div class="tutorial-hint" id="hint-moving">
+                <div class="hint-icon">&#8596;</div>
+                <p>움직이는 플랫폼!<br><small>타이밍을 맞춰 점프하세요</small></p>
+            </div>
+            <div class="tutorial-hint" id="hint-crumble">
+                <div class="hint-icon">&#9888;</div>
+                <p>무너지는 플랫폼!<br><small>밟으면 곧 사라집니다. 빨리!</small></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 클리어 화면 -->
+    <div id="clear-screen">
+        <div class="clear-content">
+            <h1>CLEAR!</h1>
+            <p class="clear-time" id="clear-time">00:00.00</p>
+            <button class="restart-btn" id="restart-btn">Play Again</button>
+        </div>
+    </div>
+
+    <!-- 페이드 오버레이 -->
+    <div id="fade-overlay"></div>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
