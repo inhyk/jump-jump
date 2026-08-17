@@ -1,0 +1,14 @@
+{
+  "slug": "jump-jump",
+  "title": "JUMP JUMP!",
+  "emoji": "🦘",
+  "category": "플랫포머",
+  "description": "위로 위로 계속 뛰어오르는 점프 게임",
+  "longDescription": "발판을 밟고 계속 위로 뛰어오르는 간단하고 중독성 있는 점프 게임입니다. 올라갈수록 발판이 좁아지고 간격이 벌어집니다. 얼마나 높이 올라갈 수 있는지 기록에 도전해 보세요.",
+  "techStack": [
+    "HTML Canvas",
+    "JavaScript"
+  ],
+  "createdAt": "2025-05",
+  "featured": false
+}
